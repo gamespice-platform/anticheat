@@ -1,0 +1,27 @@
+# gd-perf
+# Baselines only shrink: scripts/<gate> --update lowers or drops entries and refuses to add.
+addons/gs_anticheat/core/gs_command_sanity.gd::<members>::untyped_array	1
+addons/gs_anticheat/core/gs_command_sanity.gd::check_command::string_build	1
+addons/gs_anticheat/core/gs_command_sanity.gd::forget::string_build	1
+addons/gs_anticheat/core/gs_suspicion.gd::<members>::untyped_array	2
+addons/gs_anticheat/core/gs_suspicion.gd::_decay::untyped_array	1
+addons/gs_anticheat/core/gs_suspicion.gd::_entry::alloc	1
+addons/gs_anticheat/core/gs_suspicion.gd::_entry::untyped_array	1
+addons/gs_anticheat/core/gs_suspicion.gd::_remember::alloc	1
+addons/gs_anticheat/core/gs_suspicion.gd::_remember::untyped_array	2
+addons/gs_anticheat/core/gs_suspicion.gd::events::string_build	1
+addons/gs_anticheat/core/gs_suspicion.gd::forget::string_build	1
+addons/gs_anticheat/core/gs_suspicion.gd::history::alloc	1
+addons/gs_anticheat/core/gs_suspicion.gd::history::string_build	1
+addons/gs_anticheat/core/gs_suspicion.gd::history::untyped_array	1
+addons/gs_anticheat/core/gs_suspicion.gd::level::string_build	1
+addons/gs_anticheat/core/gs_suspicion.gd::load_dict::untyped_array	1
+addons/gs_anticheat/core/gs_suspicion.gd::observe::alloc	2
+addons/gs_anticheat/core/gs_suspicion.gd::observe::string_build	1
+addons/gs_anticheat/core/gs_suspicion.gd::score::string_build	1
+addons/gs_anticheat/core/gs_suspicion.gd::to_dict::untyped_array	1
+addons/gs_anticheat/core/gs_suspicion.gd::top::alloc	2
+addons/gs_anticheat/core/gs_suspicion.gd::top::untyped_array	2
+addons/gs_anticheat/core/gs_suspicion_config.gd::weight_table::alloc	1
+addons/gs_anticheat/core/gs_suspicion_config.gd::weight_table::untyped_array	1
+addons/gs_anticheat/runtime/gs_suspicion_watch.gd::id_of::string_build	2
