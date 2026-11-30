@@ -1,4 +1,4 @@
-[![GameSpice Anticheat - GameSpice addon](docs/banner.png)](https://moddingcommunity.com/a/143-gs-anticheat)
+[![GameSpice Anticheat - GameSpice addon](https://raw.githubusercontent.com/gamespice-platform/anticheat/main/docs/banner.png)](https://moddingcommunity.com/a/143-gs-anticheat)
 
 Godot 4.7+ addon for server-side anti-cheat: speed, teleport and aim-snap detectors, command and state sanity checks, a suspicion score per player, and escalation through GameSpice Server Security. Nothing is trusted from the client and no driver is installed. Part of the GameSpice addon family.
 
