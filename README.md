@@ -84,14 +84,11 @@ No shipped game vendors it yet. The example scene shows how it is wired. The who
 
 ## Status
 
-GameSpice is large and still a big work in progress, in active development. A lot of it works, but it is not ready for general use yet. APIs, addon versions and layouts can change, so expect rough edges and breaking changes. No dates are promised.
+GameSpice is still a big work in progress and in active development. A lot of it works, but it is not ready yet.
 
-It is also a very large codebase: 94 public repositories in this organisation, many addons and many games built on them, and about 700 lines of code in this repo. That size is a big part of why things take time to finish and polish.
+GameSpice and the games built on it are now over 1.5 million lines of code as a whole. There is a lot to it, and that is a big part of why things take time. It is developed by one person right now, [gamemann](https://github.com/gamemann).
 
-- Works today: Godot 4.7+ addon for server-side anti-cheat: speed, teleport and aim-snap detectors, command and state sanity checks, a suspicion score per player, and escalation through GameSpice Server Security.
-- Tested: headless suite `anticheat_selftest.tscn`.
-- Not ready: the API is still moving; the latest tag is `v0.2.0` and any tag can still bring breaking changes.
-- Problems and plans: [issue tracker](https://github.com/gamespice-platform/anticheat/issues).
+Expect rough edges and breaking changes. No dates are promised. Report problems on the [issue tracker](https://github.com/gamespice-platform/anticheat/issues).
 
 ## Licence
 
