@@ -8,10 +8,24 @@ The detectors that re-simulate movement and aim live in GameSpice Server Securit
 
 For review, `history(id)` returns a player's newest detections (kind, proof or suspicion, time; bounded by `history_per_player`, 0 is unlimited), `reset(id)` clears score and history after a person looked, and `to_dict()` / `load_dict()` let GameSpice Save keep the table. The addon still never acts: it says which level a player reached.
 
-## Install
+## Install / Getting started
 
 1. Copy `addons/gs_anticheat/` and `addons/gs_core/` into your project.
 2. Enable GameSpice Anticheat in *Project > Project Settings > Plugins*.
+
+```bash
+git clone https://github.com/gamespice-platform/anticheat
+cp -r anticheat/addons/gs_anticheat your-project/addons/   # then enable the plugin
+```
+
+## What it does
+
+| Class | What it does |
+| --- | --- |
+| `GSCommandSanity` | Pure checks on what a client claims, run on the server. |
+| `GSSuspicion` | A decaying suspicion score per player. |
+| `GSSuspicionConfig` | Every tunable of the suspicion score and the command sanity checks. |
+| `GSSuspicionWatch` | detected(session, kind, impossible, detail)` signal (GameSpice Server Security's GSAntiCheat has exactly that), feeds a [GSSuspicion], and emits [signal escalated] when a player reaches a higher level. |
 
 ## Quick start
 
