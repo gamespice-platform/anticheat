@@ -85,3 +85,15 @@ No shipped game vendors it yet. The example scene shows how it is wired. The who
 ## Licence
 
 MIT. See [LICENSE](LICENSE). Only the TMC back-end web infrastructure is not open source.
+
+## Status: work in progress
+
+GameSpice is large and still a big work in progress, in active development. A lot of it works, but it is not ready for general use yet. APIs, addon versions and layouts can change, so expect rough edges and breaking changes. No dates are promised.
+
+It is also a very large codebase: 94 public repositories in this organisation, many addons and many games built on them, and about 700 lines of code in this repo. That size is a big part of why things take time to finish and polish.
+
+- Works today: Godot 4.7+ addon for server-side anti-cheat: speed, teleport and aim-snap detectors, command and state sanity checks, a suspicion score per player, and escalation through GameSpice Server Security.
+- Tested: headless suite `anticheat_selftest.tscn`.
+- In use: games in Zee's Games run it on live servers.
+- Not ready: the API is still moving; the latest tag is `v0.2.0` and any tag can still bring breaking changes.
+- Problems and plans: [issue tracker](https://github.com/gamespice-platform/anticheat/issues).
