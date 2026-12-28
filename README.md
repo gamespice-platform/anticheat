@@ -10,7 +10,7 @@ For review, `history(id)` returns a player's newest detections (kind, proof or s
 
 ## Install / Getting started
 
-1. Copy `addons/gs_anticheat/` and `addons/gs_core/` into your project.
+1. Copy `addons/gs_anticheat/`, `addons/gs_core/` and `addons/gs_sim/` (GameSpice Sim, with its library) into your project.
 2. Enable GameSpice Anticheat in *Project > Project Settings > Plugins*.
 
 ```bash

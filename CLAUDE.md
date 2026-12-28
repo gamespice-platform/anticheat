@@ -1,6 +1,6 @@
 # GameSpice Anticheat
 
-Per-player suspicion scoring and command sanity checks for dedicated servers. Read the family [CLAUDE.md](../../CLAUDE.md) first. **The distributable is `addons/gs_anticheat/`**; it requires [GameSpice Core](../gs-core) only (`ln -s ../../gs-core/addons/gs_core addons/gs_core`, gitignored).
+Per-player suspicion scoring and command sanity checks for dedicated servers. Read the family [CLAUDE.md](../../CLAUDE.md) first. **The distributable is `addons/gs_anticheat/`**; it requires [GameSpice Core](../gs-core) (`ln -s ../../gs-core/addons/gs_core addons/gs_core`, gitignored), and at run time the library of GameSpice Sim (`addons/gs_sim`): the checks and the scores are its `GSSimCommandSanity` and `GSSimSuspicion`, reached by class name through `GSNativeHooks`. There is no script version.
 
 | Path | What |
 | --- | --- |
