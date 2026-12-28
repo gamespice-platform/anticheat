@@ -31,7 +31,7 @@ static func level_name(level: int) -> String:
 func observe(player_id: Variant, kind: StringName, impossible: bool = false, now: float = -1.0) -> GSResult:
 	if _native == null:
 		return GSResult.fail(GSError.CODE_STATE, "GameSpice Sim's library is not loaded, so nobody is scored")
-	var seen: Dictionary = _native.observe(config, player_id, kind, impossible, now)  # perf-lint: allow dynamic_call (gs-sim is asked by name)
+	var seen: Dictionary[String, Variant] = _native.observe(config, player_id, kind, impossible, now)  # perf-lint: allow dynamic_call (gs-sim is asked by name)
 	return GSResult.fail(GSError.CODE_INVALID, "suspicion needs a player id") if seen.is_empty() else GSResult.success(seen)
 
 
@@ -55,7 +55,8 @@ func events(player_id: Variant) -> int:
 # native-twin: GSSimSuspicion.history
 ## The newest detections of a player, oldest first, as [{kind, impossible, at}]: what a person reads before acting on a score. Bounded by `history_per_player`.
 func history(player_id: Variant) -> Array:
-	return [] if _native == null else _native.history(player_id)  # perf-lint: allow dynamic_call (gs-sim is asked by name)
+	var none: Array[Dictionary]
+	return none if _native == null else _native.history(player_id)  # perf-lint: allow dynamic_call (gs-sim is asked by name)
 
 
 ## Clears a player's score and history after a person reviewed them (the detection count is kept).
@@ -90,4 +91,5 @@ func size() -> int:
 # native-twin: GSSimSuspicion.top
 ## The [param n] highest scores, as [{id, score, level}], worst first. [param n] of 0 returns everyone.
 func top(n: int = 10, now: float = -1.0) -> Array:
-	return [] if _native == null else _native.top(config, n, now)  # perf-lint: allow dynamic_call (gs-sim is asked by name)
+	var none: Array[Dictionary]
+	return none if _native == null else _native.top(config, n, now)  # perf-lint: allow dynamic_call (gs-sim is asked by name)
